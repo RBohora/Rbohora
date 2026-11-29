@@ -37,7 +37,7 @@ An urban flood intelligence and emergency response platform combining satellite 
 
 **Tech:** Python · PyTorch · FastAPI · React · JavaScript · GIS/geospatial tools
 
-[View the ResQTwin repository](https://github.com/RBohora/ResQtwin)
+[ResQTwin Repository](https://github.com/RBohora/ResQtwin)
 
 ### 🎮 Photon Project
 
