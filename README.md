@@ -39,9 +39,11 @@ An urban flood intelligence and emergency response platform combining satellite 
 
 [ResQTwin Repository](https://github.com/RBohora/ResQtwin)
 
-### 🎮 Photon Project
+### 🧬 [3D Medical Image Token Pruning](https://github.com/RBohora/3D-Medical-Image-token-Pruning)
 
-A project I’m preparing to publish. I’ll add its overview, technical details, and repository link here once it’s ready.
+A research prototype for reducing visual tokens in 3D medical-image classification. It compares a dense 3D Transformer with Photon-inspired adaptive pruning on OrganMNIST3D, using 3D convolutional patch embeddings, learned saliency and retention thresholds, and compacted token sequences. In one recorded run, the minimum-retention variant reached 85.57% test accuracy while reducing tokens by 64.88% (single seed; benchmark result, not clinical validation).
+
+**Tech:** Python · PyTorch · MedMNIST · 3D CNNs · Transformers
 
 ---
 
